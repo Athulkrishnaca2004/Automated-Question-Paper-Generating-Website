@@ -8,7 +8,7 @@ AQPG is a web application that automates the creation of examination papers. Que
 GitHub
 +1
 
-Features
+Features:
 
 Role-based modules (e.g., Admin, Faculty) for managing questions, faculties, etc.
 
